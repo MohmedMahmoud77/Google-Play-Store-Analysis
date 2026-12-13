@@ -1,0 +1,13 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Office temporary and lock files
+~$*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

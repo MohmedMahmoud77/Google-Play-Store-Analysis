@@ -1,0 +1,11 @@
+Issue,Records_affected_in_raw,Rows_removed,Decision,Reason
+Exact duplicate rows,483,483,Drop exact copies; keep the first occurrence.,Repeated identical records would over-weight counts and summaries without adding new information.
+Misaligned record / invalid category and rating,1,1,Remove the one malformed record from the cleaned copy.,"Category is '1.9', rating is 19.0 (outside 1-5), and the row values are shifted across columns. The raw record remains preserved in data/raw/."
+Missing Rating,1474,0,Retain missing ratings; do not impute.,A missing rating may mean no rating was recorded; an imputed score would be invented. Rating-based questions will use only rows with a recorded rating.
+Missing Type,1,0,Set the one missing value to Free because its listed price is 0.,The price field provides direct evidence for this single record; this inference is documented and easy to audit.
+Missing Content Rating,1,0,No imputation; the missing value is on the malformed record removed above.,"The missing value is part of the same shifted row, so the removed row is not counted as a second separate removal."
+Missing Current Ver,8,0,Retain as missing.,The current version is unknown in the source; there is no defensible value to infer.
+Missing Android Ver,3,0,Retain as missing for remaining records.,The minimum supported Android version is unknown in the source; there is no defensible value to infer.
+Size value 'Varies with device',1695,0,Retain original Size text; leave derived Size_MB missing for non-numeric sizes.,"The source does not provide one numeric size for these apps, so substituting a typical size would be misleading."
+Numeric quantities stored as text,10357,0,"Add Reviews_count, Installs_lower_bound, Price_USD, and Size_MB; keep original text columns.",Normalized numeric columns support analysis while preserving source values and the meaning of install thresholds.
+Date stored as text,10357,0,Add Last_Updated_Date as a parsed date; keep Last Updated unchanged.,A date column supports time-based analysis and the original text remains available for traceability.

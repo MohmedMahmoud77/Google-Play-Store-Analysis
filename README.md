@@ -3,7 +3,7 @@
 ## Student details
 
 - **Name:** Mohamed Mahmoud
-- **Student ID:**  30509252601575
+- **Student ID:**   
 
 ## Problem
 
@@ -52,7 +52,7 @@ Then select the `.venv` Python kernel in VS Code and use **Run All** for each no
 - The median install lower-bound proxy is 100,000 for free listings and 1,000 for paid listings. These values come from install thresholds such as `1,000+`, not exact download totals.
 - Review count and install threshold have a strong rank association (Spearman ρ = 0.97). This does not establish causation or app quality.
 
-See `report/eda_summary.md` for the full summary and figures. The three minute project talk is in `presentation/google_play_store_talk.pptx`.
+See `report/eda_summary.md` for the full summary and figures. The three minute project talk is in `presentation/google_play_store_talk_final.pptx`.
 
 ## Limitations
 
